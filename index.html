@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Para ti, meu amor 💌</title>
+<meta name="claude:search" content="Página romântica de aniversário em tons de rosa e vinho. Abre com um envelope, mostra um contador do tempo juntos, galeria de fotos estilo polaroid, linha do tempo, cartões que viram e uma carta escrita letra a letra. Surpresa de aniversário para a namorada.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Nunito:wght@400;600&display=swap" rel="stylesheet">
+
+<script>
+/* =====================================================================
+   ✏️  CONFIGURAÇÃO — EDITA SÓ ESTA PARTE
+   As fotos vão na pasta /fotos (ex.: fotos/1.jpg). Usa fotos verticais
+   ou quadradas, de preferência com menos de 1 MB cada (abre mais rápido no telemóvel).
+   ===================================================================== */
+const CONFIG = {
+  nomeDela: "Kaló",
+  nomeCompleto: "Ilda Kalombo Daniel Pacala",
+  teuNome: "Mesack",
+  nascimento: "2002-12-20",              // AAAA-MM-DD → calcula a idade sozinho
+  dataAniversario: "2026-12-20",
+  inicioNamoro: "2026-08-26T00:00:00",
+  fotoCapa: "fotos/hero.jpg",
+  musica: "musica.mp3",                  // "Quando Deus Criou Você" — começa quando ela abre o envelope
+
+  frasePrincipal: "Hoje o mundo celebra o dia em que tu chegaste — e eu celebro a sorte de te ter ao meu lado.",
+
+  galeria: [
+    { foto: "fotos/kalo-sorriso.jpg", legenda: "Esse sorriso que me desarma" },
+    { foto: "fotos/casamento.jpg",    legenda: "A nossa primeira foto juntos" },
+    { foto: "fotos/beira-mar.jpg",    legenda: "Tu e eu, à beira-mar" },
+    { foto: "fotos/barco.jpg",        legenda: "Coletes postos, coração cheio" },
+    { foto: "fotos/colete.jpg",       legenda: "Deixa que eu cuido de ti" },
+    { foto: "fotos/por-do-sol.jpg",   legenda: "O nosso pôr do sol" },
+    { foto: "fotos/cafe.jpg",         legenda: "Linda até numa tarde normal" },
+    { foto: "fotos/biblia.jpg",       legenda: "A Palavra no centro de nós" },
+    { foto: "fotos/selfie-praia.jpg", legenda: "Céu azul e nós dois" },
+    { foto: "fotos/violao.jpg",       legenda: "A minha música favorita és tu" },
+    { foto: "fotos/abraco.jpg",       legenda: "O meu lugar preferido" },
+    { foto: "fotos/pes-areia.jpg",    legenda: "Pés na areia, coração em paz" },
+    { foto: "fotos/noite.jpg",        legenda: "E a noite ainda era nossa" },
+    { foto: "fotos/vestido-preto.jpg",legenda: "Elegância tem nome: Kaló" },
+    { foto: "fotos/kalo-retrato.jpg", legenda: "Simplesmente tu" }
+  ],
+
+  momentos: [
+    { data: "26 Ago 2026", titulo: "O começo", texto: "O dia em que tudo começou entre nós." },
+    { data: "24 Set 2026", titulo: "A primeira foto juntos", foto: "fotos/casamento.jpg",
+      texto: "No casamento da irmã Alcina, onde, pelo prazer do destino, tirámos a nossa primeira foto juntos." },
+    { data: "2 Nov 2026",  titulo: "O mar e o pôr do sol", foto: "fotos/por-do-sol.jpg",
+      texto: "Todas as saídas foram boas, porque estavas ao meu lado — mas esta foi a mais emocionante. 😄" },
+    { data: "11 Dez 2026", titulo: "Praia, Bíblia e violão", foto: "fotos/abraco.jpg",
+      texto: "Uma tarde inteira de leitura, música, risos e areia nos pés." },
+    { data: "20 Dez 2026", titulo: "O teu dia", texto: "E aqui estamos, a celebrar-te. 🎉" }
+  ],
+
+  razoes: [
+    "O teu sorriso, que ilumina qualquer lugar",
+    "A tua fé e a forma como buscas a Deus",
+    "A tua elegância, até no dia mais simples",
+    "Como me fazes querer ser melhor",
+    "O teu abraço, que parece casa",
+    "Simplesmente por seres tu, Kaló"
+  ],
+
+  carta: `"Os passos de um homem bom são confirmados pelo Senhor, e deleita-se no seu caminho. Ainda que caia, não ficará prostrado, pois o Senhor o sustém com a sua mão."
+— Salmos 37:23-24 (ARC)
+
+Meu amor,
+
+É com imensa alegria no coração que te escrevo esta carta. O meu rosto mal aguentava o sorriso, porque sabia que estava a escrever para ti — alguém que o Senhor, de forma extraordinária, me concedeu para eu ser feliz e para O servir ao teu lado.
+
+Porque, assim como o ferro afia o ferro, tu fazes de mim um homem melhor. E só de saber que és filha d'Ele, o meu coração alegra-se no Senhor.
+
+O homem não tem domínio nem certeza do amanhã, como te escrevi na carta do dia 1. Mas hoje podemos contemplar, mais uma vez, a graça de Deus na tua vida. Alegramo-nos contigo, meu amor, porque estás feliz; e, por seres alguém tão especial, a tua alegria e as tuas conquistas enchem os nossos corações.
+
+Assim como a salvação não vem de nós nem das obras, para que ninguém se glorie, a certeza de que és a minha amada para a vida também não veio das tuas acções nem da tua atenção. Não precisei de dias nem de meses contigo para crer que és para mim: Deus fez-me sentir e saber, porque Ele está em ti.
+
+Muito mais eu poderia escrever, mas este teu poeta só sabe de cor as palavras de sempre: eu te amo, Kaló.
+
+Feliz aniversário! Que Deus te abençoe abundantemente.
+
+Com todo o meu amor,`
+};
+</script>
+
+<style>
+  :root{
+    --bg:#fff7f5; --rose:#e45a7b; --rose-d:#b8325a; --wine:#5c1a33;
+    --gold:#c9a36a; --ink:#3b2a30; --soft:#fde4ea; --card:#ffffff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Nunito',sans-serif;background:var(--bg);color:var(--ink);overflow-x:hidden;line-height:1.6}
+  h2{font-family:'Great Vibes',cursive;font-weight:400;color:var(--rose-d);font-size:clamp(2.6rem,8vw,4rem);text-align:center;margin-bottom:.3rem}
+  .sub{text-align:center;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.15rem;color:#8a6470;margin-bottom:2.5rem}
+  section{padding:5rem 1.25rem;max-width:1000px;margin:0 auto}
+  .reveal{opacity:0;transform:translateY(30px);transition:opacity 1s ease,transform 1s ease}
+  .reveal.on{opacity:1;transform:none}
+
+  /* corações a flutuar */
+  #hearts{position:fixed;inset:0;pointer-events:none;z-index:1;overflow:hidden}
+  .heart{position:absolute;bottom:-40px;color:var(--rose);opacity:.55;animation:rise linear forwards}
+  @keyframes rise{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+
+  /* envelope de entrada */
+  #intro{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    background:radial-gradient(circle at 50% 40%,#7a2442,#3a0f20);color:#fff;text-align:center;padding:2rem;transition:opacity 1s ease,visibility 1s}
+  #intro.hide{opacity:0;visibility:hidden}
+  .envelope{font-size:5rem;animation:pulse 1.6s ease-in-out infinite;margin-bottom:1rem}
+  @keyframes pulse{50%{transform:scale(1.12)}}
+  #intro p{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-style:italic;margin-bottom:2rem;opacity:.9}
+  .btn{background:linear-gradient(135deg,var(--rose),var(--rose-d));color:#fff;border:none;padding:.95rem 2.3rem;border-radius:50px;
+    font-family:'Nunito',sans-serif;font-size:1.05rem;font-weight:600;cursor:pointer;box-shadow:0 10px 30px rgba(228,90,123,.45);transition:transform .2s}
+  .btn:hover{transform:translateY(-3px)}
+
+  /* hero */
+  #hero{min-height:100vh;max-width:none;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
+    background:linear-gradient(180deg,var(--soft),var(--bg));position:relative;z-index:2}
+  .kicker{letter-spacing:.35em;text-transform:uppercase;font-size:.8rem;color:var(--gold);font-weight:600}
+  #nome{font-family:'Great Vibes',cursive;font-size:clamp(4rem,16vw,8.5rem);color:var(--rose-d);line-height:1.1;margin:.4rem 0}
+  #frase{font-family:'Cormorant Garamond',serif;font-size:clamp(1.2rem,3.5vw,1.6rem);font-style:italic;max-width:620px;color:#6d4955}
+  #capa{width:min(220px,55vw);aspect-ratio:1;object-fit:cover;border-radius:50%;border:6px solid #fff;box-shadow:0 15px 40px rgba(92,26,51,.25);margin-bottom:1.4rem}
+  #completo{font-family:'Cormorant Garamond',serif;letter-spacing:.12em;text-transform:uppercase;font-size:.85rem;color:#a07884;margin:-.4rem 0 1.2rem}
+  .moment img{width:100%;max-width:320px;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:12px;margin-top:.7rem;box-shadow:0 8px 20px rgba(0,0,0,.1)}
+  .scroll{position:absolute;bottom:2rem;font-size:.85rem;color:#a07884;animation:bob 2s infinite}
+  @keyframes bob{50%{transform:translateY(8px)}}
+
+  /* contador */
+  .counter{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;max-width:620px;margin:0 auto}
+  .unit{background:var(--card);border-radius:18px;padding:1.2rem .5rem;text-align:center;box-shadow:0 8px 25px rgba(92,26,51,.08)}
+  .unit b{display:block;font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,6vw,2.8rem);color:var(--rose-d);line-height:1}
+  .unit span{font-size:.75rem;text-transform:uppercase;letter-spacing:.15em;color:#a07884}
+
+  /* galeria polaroid */
+  .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:2rem}
+  .polaroid{background:#fff;padding:.8rem .8rem 1.2rem;box-shadow:0 12px 30px rgba(0,0,0,.12);cursor:pointer;transition:transform .35s}
+  .polaroid:nth-child(odd){transform:rotate(-2.5deg)} .polaroid:nth-child(even){transform:rotate(2deg)}
+  .polaroid:hover{transform:rotate(0) scale(1.04);z-index:3}
+  .ph{aspect-ratio:1/1;width:100%;object-fit:cover;display:block;background:linear-gradient(135deg,#f6c9d4,#e9a3b6)}
+  .ph.missing{display:flex;align-items:center;justify-content:center;color:#fff;font-size:.9rem}
+  .polaroid p{font-family:'Great Vibes',cursive;font-size:1.5rem;text-align:center;margin-top:.6rem;color:var(--wine);line-height:1.2}
+
+  #lightbox{position:fixed;inset:0;background:rgba(20,5,12,.92);z-index:60;display:none;align-items:center;justify-content:center;flex-direction:column;padding:1.5rem}
+  #lightbox.open{display:flex}
+  #lightbox img{max-width:100%;max-height:78vh;border-radius:6px}
+  #lightbox p{color:#fff;font-family:'Great Vibes',cursive;font-size:2rem;margin-top:1rem;text-align:center}
+
+  /* linha do tempo */
+  .timeline{position:relative;max-width:700px;margin:0 auto}
+  .timeline::before{content:"";position:absolute;left:18px;top:0;bottom:0;width:2px;background:linear-gradient(var(--rose),var(--gold))}
+  .moment{position:relative;padding:0 0 2.2rem 3.4rem}
+  .moment::before{content:"❤";position:absolute;left:7px;top:2px;color:var(--rose);background:var(--bg);font-size:1.1rem}
+  .moment small{color:var(--gold);font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+  .moment h3{font-family:'Cormorant Garamond',serif;font-size:1.6rem;color:var(--wine)}
+
+  /* razões (cartões que viram) */
+  .reasons{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:1.1rem}
+  .flip{perspective:900px;height:160px;cursor:pointer}
+  .flip-in{position:relative;width:100%;height:100%;transition:transform .7s;transform-style:preserve-3d}
+  .flip.on .flip-in{transform:rotateY(180deg)}
+  .face{position:absolute;inset:0;backface-visibility:hidden;border-radius:18px;display:flex;align-items:center;justify-content:center;padding:1.2rem;text-align:center}
+  .front{background:linear-gradient(135deg,var(--rose),var(--rose-d));color:#fff;font-family:'Great Vibes',cursive;font-size:2.2rem}
+  .back{background:#fff;transform:rotateY(180deg);font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-style:italic;color:var(--wine);box-shadow:0 8px 25px rgba(92,26,51,.1)}
+
+  /* carta */
+  .letter{max-width:680px;margin:0 auto;background:#fffdf8;padding:2.5rem 2rem;border-radius:4px;
+    box-shadow:0 15px 40px rgba(92,26,51,.12);background-image:repeating-linear-gradient(transparent 0 31px,#f1e3e0 31px 32px);position:relative}
+  .letter::before{content:"";position:absolute;left:1.2rem;top:0;bottom:0;width:1px;background:#f3b3c1}
+  #carta{font-family:'Cormorant Garamond',serif;font-size:1.3rem;line-height:32px;white-space:pre-line;min-height:200px}
+  .sign{font-family:'Great Vibes',cursive;font-size:2.4rem;color:var(--rose-d);text-align:right;margin-top:.5rem;opacity:0;transition:opacity 1.5s}
+  .sign.on{opacity:1}
+  .caret{display:inline-block;width:2px;height:1.1em;background:var(--rose);vertical-align:middle;animation:blink 1s infinite}
+  @keyframes blink{50%{opacity:0}}
+
+  /* final */
+  #final{text-align:center;max-width:none;background:linear-gradient(180deg,var(--bg),var(--soft));min-height:80vh;display:flex;flex-direction:column;align-items:center;justify-content:center}
+  .cake{font-size:4.5rem;margin-bottom:1rem}
+  #final h2{font-size:clamp(3rem,10vw,5.5rem)}
+  footer{text-align:center;padding:2rem;font-size:.85rem;color:#a07884}
+
+  #musicBtn{position:fixed;bottom:1.2rem;right:1.2rem;z-index:40;width:48px;height:48px;border-radius:50%;border:none;
+    background:#fff;box-shadow:0 6px 20px rgba(0,0,0,.15);font-size:1.3rem;cursor:pointer;display:none}
+  section,#hero,#final{position:relative;z-index:2}
+</style>
+</head>
+<body>
+
+<div id="hearts"></div>
+
+<div id="intro">
+  <div class="envelope">💌</div>
+  <p id="introTxt">Tenho uma coisa para ti…</p>
+  <button class="btn" id="openBtn">Abrir</button>
+</div>
+
+<header id="hero">
+  <img id="capa" alt="">
+  <div class="kicker" id="kicker">Feliz aniversário</div>
+  <h1 id="nome"></h1>
+  <div id="completo"></div>
+  <p id="frase"></p>
+  <div class="scroll">desliza para baixo ↓</div>
+</header>
+
+<section class="reveal">
+  <h2>Juntos há</h2>
+  <p class="sub">e cada segundo contou</p>
+  <div class="counter">
+    <div class="unit"><b id="d">0</b><span>dias</span></div>
+    <div class="unit"><b id="h">0</b><span>horas</span></div>
+    <div class="unit"><b id="m">0</b><span>min</span></div>
+    <div class="unit"><b id="s">0</b><span>seg</span></div>
+  </div>
+</section>
+
+<section class="reveal">
+  <h2>As nossas memórias</h2>
+  <p class="sub">toca numa foto para a ver maior</p>
+  <div class="gallery" id="gallery"></div>
+</section>
+
+<section class="reveal">
+  <h2>A nossa história</h2>
+  <p class="sub">capítulo a capítulo</p>
+  <div class="timeline" id="timeline"></div>
+</section>
+
+<section class="reveal">
+  <h2>Porque te amo</h2>
+  <p class="sub">vira cada cartão</p>
+  <div class="reasons" id="reasons"></div>
+</section>
+
+<section class="reveal" id="cartaSec">
+  <h2>Uma carta para ti</h2>
+  <p class="sub">escrita com o coração</p>
+  <div class="letter">
+    <div id="carta"></div>
+    <div class="sign" id="sign"></div>
+  </div>
+</section>
+
+<section id="final" class="reveal">
+  <div class="cake">🎂</div>
+  <h2 id="finalTxt"></h2>
+  <p class="sub" style="margin-bottom:2rem">que este novo ano seja o mais bonito de todos</p>
+  <button class="btn" id="wishBtn">Pede um desejo ✨</button>
+</section>
+
+<footer id="foot"></footer>
+
+<div id="lightbox"><img id="lbImg" alt=""><p id="lbTxt"></p></div>
+<button id="musicBtn" aria-label="Música">🎵</button>
+<audio id="audio" loop></audio>
+
+<script>
+const C = CONFIG, $ = id => document.getElementById(id);
+
+// textos
+$('nome').textContent = C.nomeDela;
+$('completo').textContent = C.nomeCompleto || '';
+if(C.fotoCapa){ $('capa').src = C.fotoCapa; } else { $('capa').remove(); }
+const idade = C.nascimento ? new Date(C.dataAniversario).getFullYear() - new Date(C.nascimento).getFullYear() : null;
+if(idade) $('kicker').textContent = `Feliz aniversário · ${idade} anos`;
+$('frase').textContent = C.frasePrincipal;
+$('finalTxt').textContent = idade ? `Feliz ${idade} anos, ${C.nomeDela}` : `Feliz aniversário, ${C.nomeDela}`;
+$('sign').textContent = C.teuNome;
+$('foot').textContent = `Feito com ❤ por ${C.teuNome} · ${new Date(C.dataAniversario+'T12:00').toLocaleDateString('pt',{day:'numeric',month:'long',year:'numeric'})}`;
+document.title = `Para ti, ${C.nomeDela} 💌`;
+
+// galeria
+C.galeria.forEach(g => {
+  const el = document.createElement('div');
+  el.className = 'polaroid';
+  el.innerHTML = `<img class="ph" loading="lazy" alt=""><p></p>`;
+  const img = el.querySelector('img');
+  img.src = g.foto; img.alt = g.legenda;
+  img.onerror = () => { const d = document.createElement('div'); d.className='ph missing'; d.textContent = g.foto; img.replaceWith(d); };
+  el.querySelector('p').textContent = g.legenda;
+  el.onclick = () => { if(!el.querySelector('img')) return; $('lbImg').src = g.foto; $('lbTxt').textContent = g.legenda; $('lightbox').classList.add('open'); };
+  $('gallery').appendChild(el);
+});
+$('lightbox').onclick = () => $('lightbox').classList.remove('open');
+
+// linha do tempo
+C.momentos.forEach(m => {
+  const el = document.createElement('div'); el.className = 'moment';
+  el.innerHTML = `<small></small><h3></h3><p></p>`;
+  el.querySelector('small').textContent = m.data;
+  el.querySelector('h3').textContent = m.titulo;
+  el.querySelector('p').textContent = m.texto;
+  if(m.foto){ const im = document.createElement('img'); im.src = m.foto; im.alt = m.titulo; im.loading = 'lazy'; el.appendChild(im); }
+  $('timeline').appendChild(el);
+});
+
+// razões
+C.razoes.forEach((r,i) => {
+  const el = document.createElement('div'); el.className = 'flip';
+  el.innerHTML = `<div class="flip-in"><div class="face front">#${i+1}</div><div class="face back"></div></div>`;
+  el.querySelector('.back').textContent = r;
+  el.onclick = () => el.classList.toggle('on');
+  $('reasons').appendChild(el);
+});
+
+// contador
+const start = new Date(C.inicioNamoro);
+function tick(){
+  let t = Math.max(0, Math.floor((Date.now() - start) / 1000));
+  $('d').textContent = Math.floor(t/86400).toLocaleString('pt');
+  $('h').textContent = Math.floor(t%86400/3600);
+  $('m').textContent = Math.floor(t%3600/60);
+  $('s').textContent = t%60;
+}
+tick(); setInterval(tick, 1000);
+
+// corações
+function heart(n=1, big=false){
+  for(let i=0;i<n;i++){
+    const h = document.createElement('span');
+    h.className = 'heart'; h.textContent = ['❤','♥','❥','💕'][Math.floor(Math.random()*4)];
+    h.style.left = Math.random()*100 + 'vw';
+    h.style.fontSize = (big ? 18 + Math.random()*28 : 10 + Math.random()*16) + 'px';
+    h.style.animationDuration = (6 + Math.random()*6) + 's';
+    h.style.animationDelay = (big ? Math.random()*1.5 : 0) + 's';
+    $('hearts').appendChild(h);
+    setTimeout(() => h.remove(), 14000);
+  }
+}
+
+// carta com efeito máquina de escrever
+let typed = false;
+function typeLetter(){
+  if(typed) return; typed = true;
+  const el = $('carta'), txt = C.carta; let i = 0;
+  const caret = '<span class="caret"></span>';
+  (function step(){
+    el.textContent = txt.slice(0, i);
+    el.insertAdjacentHTML('beforeend', caret);
+    if(i++ < txt.length) setTimeout(step, txt[i-1] === '\n' ? 200 : 22);
+    else { el.textContent = txt; $('sign').classList.add('on'); }
+  })();
+}
+
+// aparecer ao fazer scroll
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if(e.isIntersecting){
+    e.target.classList.add('on');
+    if(e.target.id === 'cartaSec') typeLetter();
+  }
+}), {threshold:.2});
+document.querySelectorAll('.reveal').forEach(s => io.observe(s));
+
+// música
+const audio = $('audio');
+if(C.musica){ audio.src = C.musica; $('musicBtn').style.display = 'block'; }
+$('musicBtn').onclick = () => audio.paused ? audio.play() : audio.pause();
+
+// abrir
+$('introTxt').textContent = `${C.nomeDela}, tenho uma coisa para ti…`;
+$('openBtn').onclick = () => {
+  $('intro').classList.add('hide');
+  heart(30, true);
+  setInterval(() => heart(1), 1400);
+  if(C.musica){
+    audio.volume = 0; audio.play().then(() => {
+      const f = setInterval(() => { audio.volume = Math.min(1, audio.volume + .05); if(audio.volume >= 1) clearInterval(f); }, 150);
+    }).catch(()=>{});
+  }
+};
+$('wishBtn').onclick = () => heart(60, true);
+</script>
+</body>
+</html>
