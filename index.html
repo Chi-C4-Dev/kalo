@@ -350,7 +350,7 @@ const io = new IntersectionObserver(es => es.forEach(e => {
     e.target.classList.add('on');
     if(e.target.id === 'cartaSec') typeLetter();
   }
-}), {threshold:.2});
+}), {threshold:0, rootMargin:'0px 0px -15% 0px'});
 document.querySelectorAll('.reveal').forEach(s => io.observe(s));
 
 // música
