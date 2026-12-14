@@ -259,6 +259,11 @@ Com todo o meu amor,`
 <script>
 const C = CONFIG, $ = id => document.getElementById(id);
 
+// começar sempre do topo, mesmo ao actualizar a página
+if('scrollRestoration' in history) history.scrollRestoration = 'manual';
+window.scrollTo(0, 0);
+document.body.style.overflow = 'hidden';   // não deixa deslizar enquanto o envelope está fechado
+
 // textos
 $('nome').textContent = C.nomeDela;
 $('completo').textContent = C.nomeCompleto || '';
@@ -361,6 +366,8 @@ $('musicBtn').onclick = () => audio.paused ? audio.play() : audio.pause();
 // abrir
 $('introTxt').textContent = `${C.nomeDela}, tenho uma coisa para ti…`;
 $('openBtn').onclick = () => {
+  window.scrollTo(0, 0);
+  document.body.style.overflow = '';
   $('intro').classList.add('hide');
   heart(30, true);
   setInterval(() => heart(1), 1400);
